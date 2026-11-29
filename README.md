@@ -491,6 +491,9 @@
 
 - [LuxTac: A Flexible, Scalable, and Open-Source Optical Taxel Array with Distributed Three-Axis Force Sensing for Tactile Robot Learning](https://arxiv.org/abs/2611.23575), Prince et al., arxiv 2026 ([project](https://luxtac.github.io/); design files and code available)
 
+- [T-Tac: A Soft and Thin Active Thermal Tactile Sensor for Robotic In-Grasp Material Identification](https://arxiv.org/abs/2611.28939), Li et al., arxiv 2026 (code and data not verified)
+
+
 ## Robotics Applications
 <!---
 - [](), xxx et al., yyy 2023
@@ -606,6 +609,9 @@
 
 - [Ego2X: Contact-aware Transfer from Egocentric Human Data to Any Robot](https://arxiv.org/abs/2611.24138), Lyu et al., arxiv 2026 (conversion pipeline and CORE-annotated dataset promised)
 
+- [TouchBench: Can Vision-Language Models Feel Invisible Physical Properties?](https://arxiv.org/abs/2611.26883), Zeng et al., arxiv 2026 (benchmark data and code not verified)
+
+
 ### VLA/WM/LLM/VLM
 - [A Touch, Vision, and Language Dataset for Multimodal Alignment](https://arxiv.org/abs/2402.13232), Fu et al., arxiv 2024
 
@@ -714,6 +720,15 @@
 
 - [TipDex-VTLA: Learning When to Refine Actions with Touch for Dexterous Manipulation](https://arxiv.org/abs/2611.25683), Ge et al., arxiv 2026 (code and data promised)
 
+- [FORTH: Grounding Tactile VLA Execution via Forward-Only Proxy-Control Pairing](https://arxiv.org/abs/2611.26744), Li et al., arxiv 2026 ([repository](https://github.com/Jordanlllll/FORTH); implementation code available)
+
+- [Many Senses, One World: Learning Hierarchical Multimodal World Representations for Bimanual Dexterous Manipulation](https://arxiv.org/abs/2611.31782), Yang et al., arxiv 2026 (HiMoDex; code, data and demos promised but not verified)
+
+- [CoTacWAM: Joint Modeling of Vision and Touch for Robotic Manipulation](https://arxiv.org/abs/2611.34117), Jin et al., arxiv 2026 (code and data not verified)
+
+
+
+
 ### Dexterous Manipulation
 - [All the Feels: A dexterous hand with large-area tactile sensing](https://arxiv.org/pdf/2210.15658), Bhirangi et al., arxiv 2022
 
@@ -766,6 +781,9 @@
 - [DexRemo: A Force-Sensing Hand Platform and Task Suite for Contact-Rich Removal Manipulation](https://arxiv.org/abs/2611.15981), Wang et al., TRO 2026 ([project](https://dexremo.github.io/); code, hardware files and data pending)
 
 - [TMA: Sim-to-Real Forceful Humanoid Manipulation via Tactile-Driven Motor Adaptation](https://arxiv.org/abs/2611.18976), Chen et al., arxiv 2026 ([project](https://humanoid-tma.github.io/); code and data not verified)
+
+- [Self-Sensing Compliant Anthropomorphic Hand for Speed-Dictated Shared Force Control in Teleoperation](https://arxiv.org/abs/2611.32937), Wang et al., arxiv 2026 ([project](https://huijiang-wang.github.io/selfsensing-hand/); code and data not verified)
+
 
 ### Representation Learning
 - [Touch and Go: Learning from Human-Collected Vision and Touch](https://openreview.net/forum?id=ZZ3FeSSPPblo), Yang et al., NeurIPS 2022
@@ -840,6 +858,9 @@
 - [TaF-Foundation: Wrench-Grounded Cross-Sensor Tactile Representations](https://arxiv.org/abs/2611.20718), Jiang et al., arxiv 2026 ([project](https://mrjiangjm.github.io/TaF-Foundation/); code and dataset not verified)
 
 - [TacBridge: Learning Unified Tactile Representations through Cross-Sensor Correspondence](https://arxiv.org/abs/2611.20939), Fu et al., arxiv 2026 (code and data not verified)
+
+- [ViTacLab: Physically Consistent Visuo-Tactile Simulation, Benchmarking, and Representation Learning for Robotic Manipulation](https://arxiv.org/abs/2611.32476), You et al., arxiv 2026 ([project](https://youlj109.github.io/ViTacLab/); [repository](https://github.com/youlj109/ViTacLab); [runtime assets](https://huggingface.co/datasets/Yanlj/ViTacLab-assets); full-paper reproduction and checkpoints incomplete)
+
 
 ### Manipulation/Grasping
 - [Localization and manipulation of small parts using GelSight tactile sensing](https://ieeexplore.ieee.org/abstract/document/6943123), Li et al., IROS 2014
