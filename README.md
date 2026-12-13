@@ -493,6 +493,13 @@
 
 - [T-Tac: A Soft and Thin Active Thermal Tactile Sensor for Robotic In-Grasp Material Identification](https://arxiv.org/abs/2611.28939), Li et al., arxiv 2026 (code and data not verified)
 
+- [PofTac: A Robust Plastic Optical Fiber-Based Tactile Sensor for Shared Human-Robot Tactile Sensing](https://doi.org/10.1109/LRA.2026.3742286), Chung et al., RAL 2026 (code and data not verified)
+
+- [Soft Bionic Triboelectric Robotic Fingers with Distributed Tactile Sensing for Compliant Grasping and Object Recognition](https://doi.org/10.1016/j.sna.2026.118430), Dong et al., Sensors and Actuators A: Physical 2026 (code and data not verified)
+
+- [Robotic Texture Recognition via Active Sliding with a Cilia-Inspired Magnetic Tactile Sensor](https://arxiv.org/abs/2612.07406), Chen et al., arxiv 2026 (code and data not verified)
+
+
 
 ## Robotics Applications
 <!---
@@ -612,6 +619,15 @@
 - [TouchBench: Can Vision-Language Models Feel Invisible Physical Properties?](https://arxiv.org/abs/2611.26883), Zeng et al., arxiv 2026 (benchmark data and code not verified)
 
 - [TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing](https://arxiv.org/abs/2612.04906), Guo et al., arxiv 2026 (code and dataset release not verified)
+
+- [TouchHub: Tactile Retargeting from Human Gloves to Dexterous Hands without Retraining](https://arxiv.org/abs/2612.07347), Gong et al., arxiv 2026 ([project](https://touchhub2027.github.io/); code and data not verified)
+
+- [DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove](https://arxiv.org/abs/2612.10136), Lee et al., IROS 2026 ([project](https://jaylee00.github.io/Dex-FIT/); [repository](https://github.com/JayLee00/Dex-FIT), implementation not verified)
+
+- [Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove](https://arxiv.org/abs/2612.10550), Zhu et al., arxiv 2026 ([project](https://research.nvidia.com/labs/gear/dex-dagger/); hardware and code promised)
+
+- [SHEAR: Shaping Contact-Rich Assembly Policies with 1-DOF Compressive Force Feedback at Demonstration Time](https://arxiv.org/abs/2612.16675), Ding et al., RAL 2026 ([project](https://jdi-5701.github.io/SHEAR/); [code and hardware](https://github.com/JDi-5701/SHEAR))
+
 
 
 
@@ -733,6 +749,23 @@
 
 - [GuidedVTLA: Where Proactive Tactile Guidance Meets Reactive Tactile Refinement](https://arxiv.org/abs/2612.05631), Xu et al., arxiv 2026 ([project](https://shengqi77.github.io/GuidedVTLA-Web/); [code](https://github.com/Shengqi77/GuidedVTLA); training data and simulation checkpoints available)
 
+- [Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision](https://arxiv.org/abs/2611.38632), Li et al., arxiv 2026 ([project](https://iairplane.github.io/tactile_agent_page/); code and data not verified)
+
+- [Contact-WAM: Unifying Geometry and Touch in World Action Models](https://arxiv.org/abs/2612.01086), Akbari et al., arxiv 2026 ([project](https://roboforce-ai.github.io/contact-wam/); code and data not verified)
+
+- [$RT^2C$: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation](https://arxiv.org/abs/2611.38170), Ji et al., arxiv 2026 ([project](https://jxyjxyw.github.io/RT2C/); code and data not verified)
+
+- [THING: Driving Frozen Vision-Based Robot Policies by Active Touch](https://arxiv.org/abs/2612.09138), Syed et al., arxiv 2026 (code and data not verified)
+
+- [ToaSt: Touch as a State for Agentic Robot Manipulation](https://arxiv.org/abs/2612.10533), Youm et al., arxiv 2026 ([project](https://jaewony-agilab.github.io/ToaSt/); code promised)
+
+- [Contact-Informed Visuomotor Interface: Learning Force-Vision Fusion in Image Space for Contact-Rich Manipulation](https://arxiv.org/abs/2612.13510), Liu et al., arxiv 2026 (code and data not verified)
+
+- [Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation](https://arxiv.org/abs/2612.13532), Liu et al., arxiv 2026 ([project](https://bl9cksheep.github.io/touch-in-the-loop/); [code](https://github.com/bl9cksheep/touch-in-the-loop-code); [dataset](https://huggingface.co/datasets/bl9cksheep/TouchAtlas); [models](https://huggingface.co/bl9cksheep/TouchCompass); training/inference code and checkpoints pending)
+
+- [TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events](https://arxiv.org/abs/2612.17163), Wu et al., arxiv 2026 ([project](https://zijian-wu.github.io/TouchMeter/); code, data and models promised)
+
+
 
 
 
@@ -796,6 +829,11 @@
 - [M-TaSA: Two-Phased Deep Predictive Learning of Multi-Fingertip Tactile Sensory Attenuation for In-Hand Grasp and Manipulation](https://arxiv.org/abs/2612.00827), Ponnivalavan et al., arxiv 2026 (code and data not verified)
 
 - [DexTacHIL-RL: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning](https://arxiv.org/abs/2612.05756), Wang et al., arxiv 2026 (code and data not verified)
+
+- [Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation](https://arxiv.org/abs/2612.10615), Li et al., arxiv 2026 (code and data not verified)
+
+- [ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation](https://arxiv.org/abs/2612.12760), Yang et al., arxiv 2026 ([project](https://he-relier.github.io/ViTacDex/); code and weights not verified)
+
 
 
 
@@ -877,6 +915,11 @@
 - [ViTacLab: Physically Consistent Visuo-Tactile Simulation, Benchmarking, and Representation Learning for Robotic Manipulation](https://arxiv.org/abs/2611.32476), You et al., arxiv 2026 ([project](https://youlj109.github.io/ViTacLab/); [repository](https://github.com/youlj109/ViTacLab); [runtime assets](https://huggingface.co/datasets/Yanlj/ViTacLab-assets); full-paper reproduction and checkpoints incomplete)
 
 - [SeeingTouch: Grounding Touch in Vision for Contact-Rich Manipulation](https://arxiv.org/abs/2612.06044), Zhang et al., arxiv 2026 ([project](https://seeingtouch.github.io/); code and data not verified)
+
+- [HapTwin: Learning Articulated Object Dynamics from a Single Visuo-Haptic Hand Interaction](https://arxiv.org/abs/2611.41593), Wei et al., arxiv 2026 ([project](https://tt-232.github.io/HapTwin/); code and data promised)
+
+- [Explicit Contact Fields: Cross-Sensor Tactile Representation without a Shared Latent Space](https://arxiv.org/abs/2612.09141), Kang et al., arxiv 2026 (code and data not verified)
+
 
 
 
