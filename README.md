@@ -1661,6 +1661,7 @@
 - [ObjectFolder 3.0](https://www.objectfolder.org/)
 - [TVL](https://tactile-vlm.github.io/)
 - [Touch100K](https://cocacola-lab.github.io/Touch100k/)
+- [SpecStream Data Catalog](https://specstream.ai/data) : 25.9M+ structured CSV datasets across 182+ families and 56 native languages covering global companies, RIA wealth advisers, federal contractors, clinical trials, and FDA MedTech.
 
 - [TLabel-Bench: Cross-Sensor Tactile Annotation Benchmark](https://github.com/liesliy/tlabel-bench)
 ### Algorithms
