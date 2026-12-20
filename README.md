@@ -628,7 +628,17 @@
 
 - [SHEAR: Shaping Contact-Rich Assembly Policies with 1-DOF Compressive Force Feedback at Demonstration Time](https://arxiv.org/abs/2612.16675), Ding et al., RAL 2026 ([project](https://jdi-5701.github.io/SHEAR/); [code and hardware](https://github.com/JDi-5701/SHEAR))
 
+- [PHABS: A Handheld Haptic Device for Force-Annotated Bimanual Teleoperation Data](https://arxiv.org/abs/2612.20216), Joyce et al., arxiv 2026 (hardware, code and data not verified)
 
+- [CoMaR: Collecting Contact Map Representation for Cross-Embodiment Dexterous Manipulation](https://arxiv.org/abs/2612.22294), Zuo et al., arxiv 2026 ([project](https://zuozuojia.github.io/comar/); [dataset](https://huggingface.co/datasets/BrainCoTech/BrainCo-CoMaR-RevoHuman), approximately 100-hour upload in progress)
+
+- [SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning](https://arxiv.org/abs/2612.22349), Li et al., arxiv 2026 ([project](https://superdexgen-project.pages.dev/); code and data not verified)
+
+- [ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting](https://arxiv.org/abs/2612.22931), Mao et al., arxiv 2026 ([project](https://vr-impress.github.io/); code and dataset promised)
+
+- [Multimodal Tactile Dataset of 1,854 Garments under Motion-Controlled Robotic Sliding](https://arxiv.org/abs/2612.23763), Kitagishi et al., arxiv 2026 (ZOZO Garment Tactile Dataset; public release promised but not verified)
+
+- [Object-Centric Tactile Sensing for Human-to-Robot Grasp Interaction](https://arxiv.org/abs/2612.24003), Leng et al., ROBIO 2026 (code and data not verified)
 
 
 ### VLA/WM/LLM/VLM
@@ -765,10 +775,15 @@
 
 - [TouchMeter: Grounding Robotic Reward Models in Physical Interaction Events](https://arxiv.org/abs/2612.17163), Wu et al., arxiv 2026 ([project](https://zijian-wu.github.io/TouchMeter/); code, data and models promised)
 
+- [Beyond Force History: Coupled Force-Displacement Encoding and Active Probing for Contact-Rich VLAs](https://arxiv.org/abs/2612.21396), Fan et al., arxiv 2026 ([repository](https://github.com/fanxuyu02/CoFD); code and models promised)
 
+- [DexMem: Powering Dexterity with Visual and Tactile Memory](https://arxiv.org/abs/2612.21537), Sun et al., arxiv 2026 (code and benchmark promised)
 
+- [RoboTouch: Benchmarking the Robustness of Visuo-Tactile Manipulation under Tactile Observation Failures](https://arxiv.org/abs/2612.24575), Yang et al., arxiv 2026 ([project](https://yanglei18.github.io/RoboTouch-Project/); [code](https://github.com/yanglei18/RoboTouch))
 
+- [Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors](https://arxiv.org/abs/2612.24864), Xie et al., arxiv 2026 (code and data not verified)
 
+- [ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation](https://arxiv.org/abs/2612.28978), Han et al., arxiv 2026 ([code](https://github.com/Linqi-Han/ForceLab); datasets pending)
 
 
 ### Dexterous Manipulation
@@ -834,8 +849,7 @@
 
 - [ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation](https://arxiv.org/abs/2612.12760), Yang et al., arxiv 2026 ([project](https://he-relier.github.io/ViTacDex/); code and weights not verified)
 
-
-
+- [DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation](https://arxiv.org/abs/2612.25982), Chen et al., arxiv 2026 ([project](https://ntumars.github.io/DextraVerse/); [dataset](https://huggingface.co/datasets/ntumars/DextraVerse_OXT); implementation code not verified)
 
 
 ### Representation Learning
@@ -920,7 +934,9 @@
 
 - [Explicit Contact Fields: Cross-Sensor Tactile Representation without a Shared Latent Space](https://arxiv.org/abs/2612.09141), Kang et al., arxiv 2026 (code and data not verified)
 
+- [AlignTac: Learning Precise Contact Geometry and Pose from Sparse Labels](https://arxiv.org/abs/2612.20198), Huang et al., arxiv 2026 (code promised upon acceptance)
 
+- [Efficient Graph-based Tactile Processing with Canonical Marker Coding](https://arxiv.org/abs/2612.26967), Shi et al., arxiv 2026 (TacGNN; code and data not verified)
 
 
 ### Manipulation/Grasping
@@ -1161,6 +1177,11 @@
 - [Adaptive Hybrid Force-Vision Control with EMG-Derived References for Deformable Bottle Manipulation](https://arxiv.org/abs/2611.07235), Lee et al., arxiv 2026 (code and data not verified)
 
 - [Physics-Informed Tactile-based Shape Estimation of Deformable Linear Objects](https://arxiv.org/abs/2611.22990), Atari et al., arxiv 2026 (code and data not verified)
+
+- [Tactile Sensors on Fin-Ray Fingers for High-Speed, High-Accuracy Robotic Assembly](https://arxiv.org/abs/2612.19742), Buschmann et al., arxiv 2026 ([code and CAD](https://github.com/mariabuschmann/Master-s-thesis-Buschmann))
+
+- [ViViTac: A Gripper with Vision, Vibration, and Tactile Sensing for Operating Hinged Tools](https://arxiv.org/abs/2612.28134), Gong et al., arxiv 2026 (code and hardware files not verified)
+
 
 ### Classification/Recognition
 - [Majority Voting: Material Classification by Tactile Sensing Using Surface Texture](https://ieeexplore.ieee.org/abstract/document/5756488), Jamali et al., TRO 2011
