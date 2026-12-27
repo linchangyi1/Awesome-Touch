@@ -499,6 +499,18 @@
 
 - [Robotic Texture Recognition via Active Sliding with a Cilia-Inspired Magnetic Tactile Sensor](https://arxiv.org/abs/2612.07406), Chen et al., arxiv 2026 (code and data not verified)
 
+- [Multilevel Tactile Sensor with a Suspended Force-Routing Interface for Mechanically Partitioned Multimodal Sensing](https://doi.org/10.1002/adfm.80052), He et al., Advanced Functional Materials 2026 (separate pressure, shear and vibration channels; data on request)
+
+- [Highly Stretchable Additively Manufactured Capacitive Proximity and Tactile Sensors for Soft Robotic Systems](https://arxiv.org/abs/2612.18760), Alshawabkeh et al., arxiv 2026 (stretchable capacitive pad for proximity and touch)
+
+- [Mechanoreceptor-inspired flexible tactile sensor with protrusion-enhanced stress transfer for multidimensional perception of dynamic and static forces](https://doi.org/10.1007/s42114-026-02231-6), Jiang et al., Advanced Composites and Hybrid Materials 2026 (piezoelectric and piezoresistive films for dynamic and static loads)
+
+- [Mechanically Enhanced, Flexible, and Scalable Resistive Pressure-Sensing Matrix for Distributed Tactile Mapping](https://doi.org/10.1002/aisy.70681), Gandah et al., Advanced Intelligent Systems 2026 (resistive matrix with elastomeric bumpers; data on request)
+
+- [PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning](https://arxiv.org/abs/2612.39576), Qin et al., arxiv 2026 (magnetic fingertip with a printed flexure; [project](https://peppasaur.github.io/PrintTac/), [hardware guide](https://inception3d.github.io/PrintTac/), [collection code](https://github.com/Inception3D/PrintTac))
+
+- [A 28nm Tactile-to-Control Processor Enabling 4.6-ms, 1.4-mJ/Loop Agile Reaction for Scalable Dexterous-Hand Sensing](https://arxiv.org/abs/2612.40755), Zhang et al., arxiv 2026 (on-chip contact monitoring and force control)
+
 
 
 ## Robotics Applications
@@ -639,6 +651,14 @@
 - [Multimodal Tactile Dataset of 1,854 Garments under Motion-Controlled Robotic Sliding](https://arxiv.org/abs/2612.23763), Kitagishi et al., arxiv 2026 (ZOZO Garment Tactile Dataset; public release promised but not verified)
 
 - [Object-Centric Tactile Sensing for Human-to-Robot Grasp Interaction](https://arxiv.org/abs/2612.24003), Leng et al., ROBIO 2026 (code and data not verified)
+
+- [Digitizing force-assisted clinical manipulation and procedure via a wireless, multimodal tactile glove](https://doi.org/10.1038/s41467-026-79749-2), Wang et al., Nature Communications 2026 (interchangeable magnetic fingertip modules; data in article and supplements)
+
+- [MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction](https://arxiv.org/abs/2612.07365), Lv et al., arxiv 2026 (synchronized video, bilateral touch and motion capture; [project](https://gdwang08.github.io/mt-hoi/))
+
+- [Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation](https://arxiv.org/abs/2612.37032), Yang et al., arxiv 2026 (glove-supervised hand contact and response; [project](https://ant-research.github.io/Touch-AoE/), [code](https://github.com/ant-research/Touch-AoE), [dataset](https://huggingface.co/datasets/inclusionAI/Touch-AoE))
+
+- [Exo-UMI: An In-the-Wild Robot Teaching System with Exoskeleton Tracking and the Action-Conditioned Tactile Expert](https://arxiv.org/abs/2612.38187), An et al., arxiv 2026 (exoskeleton tracking and piezoresistive contact images)
 
 
 ### VLA/WM/LLM/VLM
@@ -785,6 +805,22 @@
 
 - [ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation](https://arxiv.org/abs/2612.28978), Han et al., arxiv 2026 ([code](https://github.com/Linqi-Han/ForceLab); datasets pending)
 
+- [NativeTouch: Native Tactile Alignment with the MLLM Hierarchical Perceptual Interface](https://arxiv.org/abs/2612.09463), Liu et al., arxiv 2026 (hierarchical tactile feature alignment)
+
+- [One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models](https://arxiv.org/abs/2612.11970), Sengupta and Wang, arxiv 2026 (SWAP benchmark for updating predictions after touch)
+
+- [TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models](https://arxiv.org/abs/2612.30045), Liu et al., arxiv 2026 (high-frequency tactile corrections to a frozen policy)
+
+- [4DTac: Imagining Touch from Visual Geometry for Contact-Rich Manipulation](https://arxiv.org/abs/2612.36281), Li et al., arxiv 2026 (synthetic depth and shear from visual geometry; [project](https://haoming99.github.io/4DTac), [code](https://github.com/Haoming99/4DTac), [model card](https://huggingface.co/Haoming99/4DTac))
+
+- [ForceDuplex: Full-Duplex Force-Aware Robot Agents that Listen, Feel and Revise While Acting](https://arxiv.org/abs/2612.36391), Sun et al., arxiv 2026 (force feedback during instruction changes)
+
+- [TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation](https://arxiv.org/abs/2612.37035), Wen et al., arxiv 2026 ([project](https://jeffry-wen.github.io/TouchICL-Project-Page/); [code release pending](https://github.com/Jeffry-wen/TouchICL))
+
+- [ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning](https://arxiv.org/abs/2612.37085), Xiao et al., arxiv 2026 (force-guided action sampling and compliance control)
+
+- [SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models](https://arxiv.org/abs/2612.40558), Yin et al., arxiv 2026 (tactile residuals for pretrained policies; [demos](https://fccyin.github.io/sutar-project/), [code](https://github.com/FCCYIN/SuTaR))
+
 
 ### Dexterous Manipulation
 - [All the Feels: A dexterous hand with large-area tactile sensing](https://arxiv.org/pdf/2210.15658), Bhirangi et al., arxiv 2022
@@ -850,6 +886,14 @@
 - [ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation](https://arxiv.org/abs/2612.12760), Yang et al., arxiv 2026 ([project](https://he-relier.github.io/ViTacDex/); code and weights not verified)
 
 - [DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation](https://arxiv.org/abs/2612.25982), Chen et al., arxiv 2026 ([project](https://ntumars.github.io/DextraVerse/); [dataset](https://huggingface.co/datasets/ntumars/DextraVerse_OXT); implementation code not verified)
+
+- [TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands](https://arxiv.org/abs/2612.14276), Li et al., arxiv 2026 (fingertip feedback adjusts grip force through policy noise)
+
+- [TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control](https://arxiv.org/abs/2612.30622), Liu et al., arxiv 2026 (contact forces for differentiable hand-object tracking)
+
+- [TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation](https://arxiv.org/abs/2612.39639), Li et al., arxiv 2026 ([project](https://tacspace2026.github.io/); fingertip forces aligned with local geometry)
+
+- [Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses](https://arxiv.org/abs/2612.39744), Röstel et al., arxiv 2026 (in-hand pose inference without vision)
 
 
 ### Representation Learning
@@ -937,6 +981,10 @@
 - [AlignTac: Learning Precise Contact Geometry and Pose from Sparse Labels](https://arxiv.org/abs/2612.20198), Huang et al., arxiv 2026 (code promised upon acceptance)
 
 - [Efficient Graph-based Tactile Processing with Canonical Marker Coding](https://arxiv.org/abs/2612.26967), Shi et al., arxiv 2026 (TacGNN; code and data not verified)
+
+- [CAFT: Unified Tactile Encoding with Contact-Anchored Force over Time](https://arxiv.org/abs/2612.36765), Yang et al., arxiv 2026 (cross-sensor force encoding; [project](https://linkerbot-org.github.io/CAFT/), [code](https://github.com/linkerbot-org/CAFT); data and weights pending)
+
+- [Fast Touch Processing via Tactile Token Pruning](https://arxiv.org/abs/2612.40345), Haufe et al., arxiv 2026 (pruning tactile patches using a no-contact reference; [code](https://github.com/lasr-lab/tactile-token-pruning))
 
 
 ### Manipulation/Grasping
@@ -1182,6 +1230,12 @@
 
 - [ViViTac: A Gripper with Vision, Vibration, and Tactile Sensing for Operating Hinged Tools](https://arxiv.org/abs/2612.28134), Gong et al., arxiv 2026 (code and hardware files not verified)
 
+- [Separating Benign Micro-Slip from Grasp Failure: Cross-Gripper FiLM Tactile-Wrist Fusion and Cost-Aware Reflex Control under Stribeck Contact](https://arxiv.org/abs/2612.25707), Pareek et al., arxiv 2026 (simulated slip detection with wrist and fingertip signals)
+
+- [The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success](https://arxiv.org/abs/2612.30564), Karacan et al., arxiv 2026 (tactile histories guide transitions in demonstrated processes)
+
+- [Force-Aware Keypoint Policies: Visuo-Tactile Generalization for Tool-Use](https://arxiv.org/abs/2612.30865), Ariki and Narita, arxiv 2026 (force-aware tool use across different tongs)
+
 
 ### Classification/Recognition
 - [Majority Voting: Material Classification by Tactile Sensing Using Surface Texture](https://ieeexplore.ieee.org/abstract/document/5756488), Jamali et al., TRO 2011
@@ -1417,6 +1471,10 @@
 
 - [HOForce: Motion and Force Reconstruction of Hand-Object Interaction Using a Single-View RGB-D Video](https://arxiv.org/abs/2611.23871), Wang et al., arxiv 2026 ([project](https://huggingface.co/spaces/fnoi16wjhui/HOForce); code and data not independently verified)
 
+- [I Feel How You See: A Dynamics Model for Predicting Forces and Kinematics for High-Touch Robotic Manipulation](https://arxiv.org/abs/2612.31969), Kamtikar et al., arxiv 2026 ([project](https://bin-dynamics-model.github.io/), [gated ARMBench dataset](https://huggingface.co/datasets/amazon/armbench-bin-dynamics))
+
+- [Touch Has Memory: Learning Shared Response Models for Few-Shot Calibration of Soft Tactile Sensors](https://arxiv.org/abs/2612.35391), Yang et al., arxiv 2026 (history-dependent force calibration; code and recordings promised)
+
 ### Tactile Policies for Legged Robots
 - [LocoTouch: Learning Dynamic Quadrupedal Transport with Tactile Sensing](https://arxiv.org/abs/2505.23175), Lin et al., CoRL 2025
 
@@ -1530,6 +1588,8 @@
 
 - [TouchTherm: Building Multimodal Digital Twins of Objects for Tactile and Thermal Rendering](https://arxiv.org/abs/2610.01943), Zhang et al., arxiv 2026
 
+- [Biomimetic Dual-modality Tactile Simulation Bridging Cross-Sensor Tactile Perception](https://arxiv.org/abs/2612.38778), Cheng et al., arxiv 2026 (TacDuo simulates synchronized force and optical tactile signals)
+
 
 
 ### Library
@@ -1585,6 +1645,10 @@
 
 
 - [Tactile-Based Robotic Manipulation: From Mechanics-Driven to Data-Driven Perspectives](https://arxiv.org/abs/2610.30438), Xiang et al., Annual Review of Control, Robotics, and Autonomous Systems 2027 ([published version](https://doi.org/10.1146/annurev-control-032125-030330))
+
+- [Embodied Visuo-Tactile Intelligence in Robotics: From Predictive Perception and Active Learning to Robust Grasping and Manipulation](https://arxiv.org/abs/2612.32233), Kaboli, arxiv 2026 (review of active visuo-tactile perception)
+
+- [Tactile World Models for Robotic Grasping and Manipulation](https://arxiv.org/abs/2612.32297), Kaboli, arxiv 2026 (review of action-conditioned contact prediction)
 
 ## Thesis
 ### Master
