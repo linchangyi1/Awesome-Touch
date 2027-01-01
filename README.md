@@ -1735,6 +1735,7 @@
 - [AllSight](https://github.com/osheraz/allsight_sim)
 - [Taccel](https://github.com/Taccel-Simulator/Taccel)
 - [Genesis World](https://github.com/Genesis-Embodied-AI/genesis-world) ([docs](https://genesis-world.readthedocs.io/en/latest/user_guide/sensing/tactile.html))
+- [BotsTest AI Lab](https://ai.botstest.com/) - Zero-install browser embodied-AI and MuJoCo WASM workbench with 74 official robot models, 41 benchmarks, 18 VLA policy specs (ACT, SmolVLA, π0.5, RT-1-X), and an OXE/LeRobot/OpenPI lab
   
 ### Dataset
 - [Visual-Tactile_Dataset](https://github.com/tsinghua-rll/Visual-Tactile_Dataset)
